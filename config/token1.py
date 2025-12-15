@@ -1,1 +1,1 @@
-bot_token = "8203557216:AAHDo4Wl697Pvb2yfxC4Btf8KoKiM0JsmPw"
+bot_token = "bot token yozing"

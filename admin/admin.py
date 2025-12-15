@@ -1,1 +1,1 @@
-admin = [7515665189]
+admin = ["admin id yozing"]

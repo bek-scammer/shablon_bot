@@ -1,0 +1,10 @@
+from aiogram import Router, types
+from aiogram.filters import CommandStart
+from state import Register
+
+router = Router()
+
+@router.message(CommandStart())
+async def start_handler(message: types.Message, state):
+    await message.answer("📸 Rasm yuboring")
+    await state.set_state(Register.photo)
